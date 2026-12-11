@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing Plans - Sanjay U</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="pricing" aria-labelledby="title">
+      <h1 id="title">Choose your plan</h1>
+      <p class="intro">Simple pricing for every stage. Save about 20% with yearly billing.</p>
+
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" id="monthly" aria-pressed="true" class="active">Monthly</button>
+        <button type="button" id="yearly" aria-pressed="false">Yearly</button>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h2>Starter</h2>
+          <p class="who">For individuals getting started</p>
+          <p class="amount"><span class="symbol">₹</span><span class="price" data-monthly="299" data-yearly="2870">299</span></p>
+          <p class="unit">per month</p>
+          <ul>
+            <li>1 project</li>
+            <li>2 GB storage</li>
+            <li>Basic analytics</li>
+            <li>Community support</li>
+            <li>Email notifications</li>
+          </ul>
+          <button type="button" class="cta">Start with Starter</button>
+        </article>
+
+        <article class="card popular">
+          <span class="ribbon">Popular</span>
+          <h2>Pro</h2>
+          <p class="who">For growing freelancers and creators</p>
+          <p class="amount"><span class="symbol">₹</span><span class="price" data-monthly="599" data-yearly="5750">599</span></p>
+          <p class="unit">per month</p>
+          <ul>
+            <li>10 projects</li>
+            <li>50 GB storage</li>
+            <li>Advanced analytics</li>
+            <li>Priority email support</li>
+            <li>Custom domain</li>
+          </ul>
+          <button type="button" class="cta">Go Pro</button>
+        </article>
+
+        <article class="card best">
+          <span class="ribbon">Best Value</span>
+          <h2>Team</h2>
+          <p class="who">For small teams working together</p>
+          <p class="amount"><span class="symbol">₹</span><span class="price" data-monthly="1199" data-yearly="11510">1,199</span></p>
+          <p class="unit">per month</p>
+          <ul>
+            <li>Unlimited projects</li>
+            <li>500 GB storage</li>
+            <li>Team dashboards</li>
+            <li>Chat and email support</li>
+            <li>10 team members</li>
+          </ul>
+          <button type="button" class="cta">Choose Team</button>
+        </article>
+      </div>
+      <p class="note">Sample prices for a design exercise. No real product is being sold.</p>
+    </section>
+  </main>
+</body>
+</html>
